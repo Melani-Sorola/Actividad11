@@ -53,7 +53,7 @@
     </div>
 
     <footer>
-        <p>Created by: Melani Yaribeth Cruz Sorola - Tecmilenio</p>
+        <p>Created by: Melani Yaribeth Cruz Sorola - Monica Yuliana Alvarado Tamayo - Sharon Chelsea Morales Torres - Tecmilenio</p>
     </footer>
 </body>
 </html>

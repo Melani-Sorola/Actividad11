@@ -10,5 +10,7 @@ It includes a main layout with a menu, three different sections, and a footer vi
 - **Contact:** Section with contact details.
 
 ## Developer
+Monica Yuliana Alvarado Tamayo 
+Sharon Chelsea Morales Torres
 Melani Yaribeth Cruz Sorola  
 Tecnológico de Monterrey - Tecmilenio  
